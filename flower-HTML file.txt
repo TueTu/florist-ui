@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom-street</title>
+    <link rel="stylesheet" href="./pro_stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- header section open  -->
+    <header>
+        <div class="lists">
+            <a href="#">SHOP</a>
+            <a href="#">CARE</a>
+            <span class="logo">BLOOM STREET</span>
+            <a href="#">VISIT US</a>
+            <a href="#">CONTACT US</a>
+        </div>
+    </header>
+    <!-- header section close  -->
+    <!--  section2 open  -->
+    <div class="container">
+        <img src="./nature-3361174.jpg" alt="">
+        <div class="intro">
+            <h1>Make them smile.</h1>
+            <h4>Order today, delivered tomorrow.</h4>
+            <button class="btn">SHOP NOW</button>
+        </div>
+    </div>
+    <!--  section2 closed  -->
+    <!-- section3 open -->
+    <div class="container3">
+        <h3>Bloom Street favourites</h3>
+        <div class="threeimg">
+            <img src="./Une Femme Tient Un Bouquet Festif Avec Des Fleurs De Chrysathème Dans Ses Mains_ _ Photo Gratuite.jpg" alt="">
+            <img src="./5d634b3f-0b4a-45a4-ab25-f3f1e9b07d78.jpg" alt="">
+            <img src="./ae0039ec-9dc7-4baf-ae56-c1e7de2f2825.jpg" alt="">
+        </div>
+        <button class="btn">SHOP NOW</button>
+        <h3>Why pick Bloom Street?</h3>
+        <div class="threetext">
+            <span>Fresh flowers from ourplant nursury.</span>
+            <span>Ordered today, delivered tomorrow.</span>
+            <span>Beautiful arranged, whatever the ocasion.</span>
+
+        </div>
+
+    </div>
+    <!-- section3 closed -->
+    <!-- section4 start -->
+    <div class="container4">
+        <img src="./pexels-pixabay-68507 (1).jpg" alt="">
+        <div class="bigbox">
+            <div class="box">
+                <h3>Planning an event?</h3>
+                <span>Got an event where you need a show. Stopping display? We'll help you with beautiful floral arrangements for your event.</span>
+            </div>
+            <button class="btn">SHOP NOW</button>
+        </div>
+        
+    </div>
+    <!-- section4 end -->
+    <!-- section5 start -->
+    <div class="container5">
+       <div class="maingrid">
+        <img src="./annie-spratt-01Wa3tPoQQ8-unsplash.jpg" alt="">
+        <div class="gridtext">
+            <h3>Need a little help?</h3>
+            <span>Do you have truoble keeping your plants alive? We've put together a simple cheat sheet on how to care for your BLOOM street flowers so that they can make your smile for even linger</span>
+            <button class="btn">HOW TO CREATE FOR YOUR PLANTS</button>
+        </div>
+        <img src="./4000x4000-beautiful-flowers-hd-picture-11-freedesignfile.jpg" alt="">
+        <div class="gridtext2">
+            <h3>Make us smile</h3>
+            <span>We'd love to see you! Pop by and we will be happy to about caring for your flowers, help you plan your floral arrangements and have a general chat.</span>
+            <h5>Find us</h5>
+            <span>Bloom Street</span>
+            <span>London, UK</span>
+            <h5>Opening hours</h5>
+            <span>Monday- Saturday: 9am- 6pm</span>
+            <span>Sunday: 10am- 4pm</span>
+        </div>
+       </div>
+
+    </div>
+    <!-- section5 end -->
+    <!-- footer start -->
+    <div class="footer">
+        <h4>Contact us</h4>
+        <div class="mainlist">
+            <div class="list1">
+                <ul>
+                    <li>CONTACT@BLOOMSTREET.CO.UK</li>
+                    <li>BLOOM STREET</li>
+                    <li>LONDON, UK</li>
+                </ul>
+            </div>
+            <div class="lists2">
+                <div class="lists">
+                    <ul>
+                        <li><a href="#">SHOP</a></li>
+                        <li><a href="#">CARE</a></li>
+                        <li><a href="#">VISIT US</a></li>
+                        <li><a href="#">CONTACT</a></li>
+                    </ul>
+                </div>
+                <div class="lists">
+                    <ul>
+                        <li><a href="#">FAQS</a></li>
+                        <li><a href="#">SHIPPING</a></li>
+                        <li><a href="#">PRIVACY POLICY</a></li>
+                        <li><a href="#">TERMS</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="social">
+            <span><a href="#"><i class="fa-brands fa-instagram"></i></a></span>
+            <span><a href="#"><i class="fa-brands fa-facebook-f"></i></a></span>
+            <span><a href="#"><i class="fa-brands fa-pinterest"></i></a></span>
+        </div>
+    </div>
+    <!-- footer end -->
+</body>
+</html>
